@@ -6,8 +6,6 @@ Builder of tools that respect your time, your privacy, and your workflow. Founde
 
 ### 🚀 Projects
 
-📊 **[Dataetic](https://dataetic.com)** — Your data is scattered across databases, SaaS tools, ad platforms and spreadsheets, and using it shouldn't need a data team. One governed engine for pipelines, dashboards and AI agents. Private beta.
-
 💰 **[Hundo](https://hundo.in)** — Indian family wealth hides in seven places: bank, EPF, mutual funds, gold, LIC, property papers. Photograph the documents, get one honest net worth number, marked to market daily. Data stays in India.
 
 🧘 **[FavTray](https://favtray.com)** — Four hours deep in a problem, you forget to stand up, drink water, or look away from the screen. Gentle reminders from your Mac menu bar that never break your flow.
